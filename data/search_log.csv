@@ -1,0 +1,5 @@
+id,database,interface,date_run,run_by,query_ref,fields,filters,hits,role
+S1,Scopus,scopus.com Advanced search,2026-10-16 (confirmed by the authors 2026-10-17),authors (H. Sharma),search_strings.md S1,TITLE-ABS-KEY,"PUBYEAR 2021-2026; DOCTYPE ar, cp; LANGUAGE English",5998,search of record (screened)
+S2,Scopus,scopus.com Advanced search,2026-10-16 (confirmed by the authors 2026-10-17),authors,search_strings.md S2,TITLE-ABS-KEY,"PUBYEAR 2021-2026; DOCTYPE ar, cp; LANGUAGE English",3087,gap query (screened)
+S3,Scopus,scopus.com Advanced search,2026-10-16 (confirmed by the authors 2026-10-17),authors,search_strings.md S3,TITLE-ABS-KEY,PUBYEAR 2021-2026; DOCTYPE re; LANGUAGE English,139,review articles for Table 1 (not in the framework flow)
+A1,arXiv,export.arxiv.org API (Atom),2026-10-16 07:42 UTC,Claude (assistant) via built-in browser,search_strings.md A1,ti/abs + categories,"submittedDate 2021-01-01..2026-10-16; cs.CV, cs.CL, cs.MM, cs.AI, eess.IV",951,MLLM-era preprints (screened)

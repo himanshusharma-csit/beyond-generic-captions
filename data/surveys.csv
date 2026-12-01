@@ -1,0 +1,13 @@
+key,authors_short,year,venue,scope,axis,domain,linguistic,notes,stylistic,coding_source
+Survey_2023_Stefanini,Stefanini et al.,2023,IEEE TPAMI,General,Architectural,no,partial,added; visual encoding / language models / training / datasets / metrics,partial,PDF: multilingual captioning paragraph (p.14); stylized and personality captioning paragraph (p.15)
+Survey_2023_Beddiar,Beddiar et al.,2023,AI Review,Medical captioning,Architectural,single,no,added; rapid review following an adapted PRISMA protocol,no,PDF: no stylized content
+Survey_2023_Bashmal,Bashmal et al.,2023,IEEE GRSM,Remote sensing,Task-centric,single,no,added; captioning / retrieval / VQA / generation,no,PDF: bilingual RS datasets mentioned only; no stylized content
+Survey_Sharma_2023,Sharma \& Padha,2023,AI Review,General,Architectural,no,partial,original Table I,no,"PDF: paragraph listing Chinese, Hindi, Japanese captioning works (p.6); stylized captioning excluded from scope (p.4)"
+Survey_2023_Ghandi,Ghandi et al.,2023,CSUR,General,Architectural,no,no,original Table I,yes,PDF: stylized-captions subsection reviewing several models (pp.16-17)
+Survey_Sharma_2024,Sharma \& Padha,2024,IJMIR,General + domains,Domain-centric,yes,partial,original Table I,no,"PDF: non-English captioning is one sub-domain of Progressive IC (Sect. 2.2, p.5; Sect. 3.1.5, p.9); no mention of stylized, sentiment or humorous captioning in the full text"
+Survey_2024_Ibrahim,Ibrahim \& Shati,2024,Iraqi J. Sci.,Multilingual captioning,Language-centric,no,yes,added,partial,PDF: FlickrStyle10K listed among datasets (pp.8-9)
+2025_Albadarneh,Albadarneh et al.,2025,CS Review,Multilingual captioning,Architectural,partial,yes,original Table I,partial,PDF: short sections on medical reports (2.7) and RS captioning (2.8); stylized captions named as a category (p.5)
+2025_Abdulgalil,Abdulgalil \& Basir,2025,NLP Journal,General,Model-centric,no,no,original Table I; linguistic changed to partial (: the text credits it with language resourcing),no,PDF: one sentence on cross-lingual transfer (p.16); no stylized content
+Survey_2025_Sarto,Sarto et al.,2025,IJCAI,Caption evaluation,Metric-centric,no,no,added,no,"PDF: style refers to caption length/detail for evaluation, not stylized captioning"
+2026_Lupascu,Lupa{\c{s}}cu et al.,2026,Inf. Fusion,Low-resource languages,Data-centric,no,yes,added; discussed in Section IV-A,no,"PDF: sentiment appears as an NLP task, not caption style"
+Survey_2023_Xu,Xu et al.,2023,Neurocomputing,General and medical,Architectural,partial,partial,,partial,PDF: methods in natural and medical fields (abstract p.1); Chinese and Bengali captioners mentioned (p.10); FlickrStyle10K and SentiCap listed (p.5)

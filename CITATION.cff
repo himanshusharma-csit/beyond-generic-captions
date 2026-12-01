@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use these data or scripts, please cite the article."
+title: "Beyond Generic Captions: Domain, Language, and Style Adaptation in Image Captioning — review data and scripts"
+authors:
+  - family-names: Jasrotia
+    given-names: Marvi
+    affiliation: Bennett University
+  - family-names: Sharma
+    given-names: Himanshu
+    affiliation: Bennett University
+  - family-names: Kumar
+    given-names: Ashwani
+    affiliation: Bennett University
+repository-code: "https://github.com/himanshusharma-csit/beyond-generic-captions"
+license: [MIT, CC-BY-4.0]
+preferred-citation:
+  type: article
+  title: "Beyond Generic Captions: Domain, Language, and Style Adaptation in Image Captioning"
+  authors:
+    - family-names: Jasrotia
+      given-names: Marvi
+    - family-names: Sharma
+      given-names: Himanshu
+    - family-names: Kumar
+      given-names: Ashwani
+  journal: "IEEE Access"
+  year: 2026
+  notes: "Under review"

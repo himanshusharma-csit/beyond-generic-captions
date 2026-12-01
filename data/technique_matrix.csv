@@ -1,0 +1,7 @@
+technique,fields,regex,GIC,MIC,RS,UW,Media,CHIC,IEC,AS
+CLIP or vision-language pretrained encoder,encoder,CLIP|BLIP|VinVL|Oscar|RemoteCLIP|ViT-L/14|ViT-B/(?:16|32)|SigLIP|EVA,10,0,1,0,1,3,4,2
+"CNN encoder (ResNet, VGG, DenseNet, Inception)",encoder,ResNet|VGG|DenseNet|Inception|EfficientNet|Xception|MobileNet,37,9,24,4,8,4,5,4
+LSTM or GRU decoder,decoder,LSTM|GRU|RNN,29,4,13,3,4,2,8,5
+Transformer decoder,decoder,Transformer|BERT|BART,46,13,15,8,6,4,4,2
+Pretrained language model or LLM decoder,decoder,GPT|LLaMA|Llama|Vicuna|Qwen|mT5|T5|OPT|LLM|Mistral|BART|InternLM|Phi,9,3,1,0,1,2,2,1
+MLLM or LLM-based captioning,key,key in data/mllm_adaptation.csv,3,4,1,0,0,2,1,1

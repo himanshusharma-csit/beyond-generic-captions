@@ -1,0 +1,155 @@
+id,location,quantity,manuscript,recomputed,status
+S1,Sec. II-B; Table S1,S1 records,5998,5998,match
+S2,Sec. II-B; Table S1,S2 records,3087,3087,match
+A1,Sec. II-B; Table S1,A1 records,951,951,match
+ident,Fig. 1,records identified,10036,10036,match
+dup,Sec. II-B; Fig. 1,duplicates removed,2180,2180,match
+dupArxiv,Sec. II-B; Fig. 1,arXiv copies of Scopus records,410,410,match
+dupScopus,Sec. II-B; Fig. 1,same DOI + same title/year,1770,1770,match
+screened,Sec. II-D; Fig. 1,records screened,7856,7856,match
+p1n,Sec. II-D; Fig. 1,phase-1 sample size,1571,1571,match
+p1share,Sec. II-D,phase-1 sample share of each source (%),20.0/20.0/20.0,20.0/20.0/20.0,match
+kappa,Sec. II-D,"Cohen's kappa, exclude vs proceed",0.63,0.63,match
+kappaCI,Sec. II-D,95% CI,0.59-0.68,0.59-0.68,match
+agree,Sec. II-D,observed agreement (%),86.7,86.7,match
+kappa3,Sec. II-D,"Cohen's kappa, three-way",0.61,0.61,match
+exE17,Sec. II-D; Fig. 1,excluded E1-E7,1634,1634,match
+exR,Sec. II-D; Fig. 1,excluded R (related task),990,991,MISMATCH
+exE9,Sec. II-D; Fig. 1,excluded E9,2573,1449,MISMATCH
+map,Abstract; Sec. II-D; Fig. 1,systematic map (included records),2659,2598,MISMATCH
+daic,Sec. VIII; Table 8,DAIC records,778,745,MISMATCH
+daicPct,Sec. VIII,DAIC share of the map (%),29.3,28.7,MISMATCH
+gic,Sec. VIII,GIC records,1871,1843,MISMATCH
+unclear,Sec. VIII,records not assignable,10,10,match
+map_MIC,Sec. VIII; Table 8,Healthcare & Medical: map records,282,272,MISMATCH
+mapPct_MIC,Sec. VIII; Table 8,Healthcare & Medical: share of DAIC (%),36.2,36.5,MISMATCH
+t2_MIC,Table 8,Healthcare & Medical: frameworks reviewed in depth,19,19,match
+ratio_MIC,Sec. VIII; Table 8,Healthcare & Medical: ratio of shares,0.5,0.5,match
+map_RS,Sec. VIII; Table 8,Remote Sensing: map records,222,211,MISMATCH
+mapPct_RS,Sec. VIII; Table 8,Remote Sensing: share of DAIC (%),28.5,28.3,MISMATCH
+t2_RS,Table 8,Remote Sensing: frameworks reviewed in depth,30,30,match
+ratio_RS,Sec. VIII; Table 8,Remote Sensing: ratio of shares,1.0,1.0,match
+map_A&S,Sec. VIII; Table 8,Assistive & Safety: map records,107,103,MISMATCH
+mapPct_A&S,Sec. VIII; Table 8,Assistive & Safety: share of DAIC (%),13.8,13.8,match
+t2_A&S,Table 8,Assistive & Safety: frameworks reviewed in depth,9,9,match
+ratio_A&S,Sec. VIII; Table 8,Assistive & Safety: ratio of shares,0.6,0.6,match
+map_Media,Sec. VIII; Table 8,Media & Content Creation: map records,67,63,MISMATCH
+mapPct_Media,Sec. VIII; Table 8,Media & Content Creation: share of DAIC (%),8.6,8.5,MISMATCH
+t2_Media,Table 8,Media & Content Creation: frameworks reviewed in depth,10,10,match
+ratio_Media,Sec. VIII; Table 8,Media & Content Creation: ratio of shares,1.1,1.2,MISMATCH
+map_I&E-Com,Sec. VIII; Table 8,Industrial & E-Commerce: map records,54,49,MISMATCH
+mapPct_I&E-Com,Sec. VIII; Table 8,Industrial & E-Commerce: share of DAIC (%),6.9,6.6,MISMATCH
+t2_I&E-Com,Table 8,Industrial & E-Commerce: frameworks reviewed in depth,14,14,match
+ratio_I&E-Com,Sec. VIII; Table 8,Industrial & E-Commerce: ratio of shares,2.0,2.1,MISMATCH
+map_CHIC,Sec. VIII; Table 8,Cultural Heritage: map records,32,38,MISMATCH
+mapPct_CHIC,Sec. VIII; Table 8,Cultural Heritage: share of DAIC (%),4.1,5.1,MISMATCH
+t2_CHIC,Table 8,Cultural Heritage: frameworks reviewed in depth,10,10,match
+ratio_CHIC,Sec. VIII; Table 8,Cultural Heritage: ratio of shares,2.4,1.9,MISMATCH
+map_UW,Sec. VIII; Table 8,Underwater: map records,14,9,MISMATCH
+mapPct_UW,Sec. VIII; Table 8,Underwater: share of DAIC (%),1.8,1.2,MISMATCH
+t2_UW,Table 8,Underwater: frameworks reviewed in depth,10,10,match
+ratio_UW,Sec. VIII; Table 8,Underwater: ratio of shares,5.4,8.1,MISMATCH
+micVsRs,Sec. VIII,MIC records / RS records,1.3,1.3,match
+sens_RS+UW merged,Sec. VIII,"largest group, RS+UW merged",MIC,MIC,match
+sens_RSIC vs RSICC,Sec. VIII,"largest group, RSIC vs RSICC",MIC,MIC,match
+sens_e-commerce vs inspection,Sec. VIII,"largest group, e-commerce vs inspection",MIC,MIC,match
+sens_assistance vs safety,Sec. VIII,"largest group, assistance vs safety",MIC,MIC,match
+fw,Abstract; Sec. II-E,frameworks reviewed in depth,189,189,match
+fwYears,Sec. II-E,publication years,2021-2026,2021-2026,match
+venues,Sec. II-E,journal / conference / preprint,141/44/4,141/44/4,match
+retrieved,Sec. II-E; Fig. 1,retrieved by the searches / added by the authors,177/12,177/12,match
+q12,Sec. II-E; Fig. 1,peer-reviewed and public benchmark,148,148,match
+gic63,Sec. II-E,GIC frameworks,63,63,match
+gic31,Sec. II-E; Table S3,GIC frameworks that qualify,31,31,match
+gic32,Sec. II-E; Table S3,other GIC frameworks,32,32,match
+gicPrimary,Table 6,GIC-primary frameworks (GIC + linguistic + stylistic),87,87,match
+daicFw,Sec. V; Table 8,DAIC frameworks,102,102,match
+micClin,Sec. V-B1,MIC frameworks with a clinical-efficacy measure,10,10,match
+rsTasks,Sec. V-B2,RSIC / RSICC / RSIS,19/10/1,19/10/1,match
+uw,Sec. V-B3,underwater frameworks,10,10,match
+media,Sec. V-B4,news / social media frameworks,8/2,8/2,match
+insp,Sec. V-B6,industrial inspection frameworks,6,6,match
+ling,Sec. V-C1,linguistic: Hindi/multi/Arabic/Assamese/Chinese/spoken,5/4/1/1/1/1,5/4/1/1/1/1,match
+lingN,Sec. V-C1,linguistic (GIC-primary) frameworks,13,13,match
+s5,Table S5,rows / R1 / R2 / R4,27/9/3/12,27/9/3/12,match
+mllm,Sec. V-D; Table 5,MLLM/LLM-based frameworks,16,16,match
+mllmAd,Sec. V-D,full / LoRA / prompt / prompt learning / other,5/4/3/1/3,5/4/3/1/3,match
+mllmOwn,Sec. V-D,own benchmark only,6,6,match
+mllmCmp,Sec. V-D,compared with dedicated / on a public benchmark,11/8,11/8,match
+t6_CLIP or visi_GIC,Table 6,CLIP or vision-language pretrained encoder / GIC,10,10,match
+t6_CLIP or visi_MIC,Table 6,CLIP or vision-language pretrained encoder / MIC,0,0,match
+t6_CLIP or visi_RS,Table 6,CLIP or vision-language pretrained encoder / RS,1,1,match
+t6_CLIP or visi_UW,Table 6,CLIP or vision-language pretrained encoder / UW,0,0,match
+t6_CLIP or visi_Media,Table 6,CLIP or vision-language pretrained encoder / Media,1,1,match
+t6_CLIP or visi_CHIC,Table 6,CLIP or vision-language pretrained encoder / CHIC,3,3,match
+t6_CLIP or visi_IEC,Table 6,CLIP or vision-language pretrained encoder / IEC,4,4,match
+t6_CLIP or visi_AS,Table 6,CLIP or vision-language pretrained encoder / AS,2,2,match
+t6_CNN encoder _GIC,Table 6,"CNN encoder (ResNet, VGG, DenseNet, Inception) / GIC",37,37,match
+t6_CNN encoder _MIC,Table 6,"CNN encoder (ResNet, VGG, DenseNet, Inception) / MIC",9,9,match
+t6_CNN encoder _RS,Table 6,"CNN encoder (ResNet, VGG, DenseNet, Inception) / RS",24,24,match
+t6_CNN encoder _UW,Table 6,"CNN encoder (ResNet, VGG, DenseNet, Inception) / UW",4,4,match
+t6_CNN encoder _Media,Table 6,"CNN encoder (ResNet, VGG, DenseNet, Inception) / Media",8,8,match
+t6_CNN encoder _CHIC,Table 6,"CNN encoder (ResNet, VGG, DenseNet, Inception) / CHIC",4,4,match
+t6_CNN encoder _IEC,Table 6,"CNN encoder (ResNet, VGG, DenseNet, Inception) / IEC",5,5,match
+t6_CNN encoder _AS,Table 6,"CNN encoder (ResNet, VGG, DenseNet, Inception) / AS",4,4,match
+t6_LSTM or GRU _GIC,Table 6,LSTM or GRU decoder / GIC,29,29,match
+t6_LSTM or GRU _MIC,Table 6,LSTM or GRU decoder / MIC,4,4,match
+t6_LSTM or GRU _RS,Table 6,LSTM or GRU decoder / RS,13,13,match
+t6_LSTM or GRU _UW,Table 6,LSTM or GRU decoder / UW,3,3,match
+t6_LSTM or GRU _Media,Table 6,LSTM or GRU decoder / Media,4,4,match
+t6_LSTM or GRU _CHIC,Table 6,LSTM or GRU decoder / CHIC,2,2,match
+t6_LSTM or GRU _IEC,Table 6,LSTM or GRU decoder / IEC,8,8,match
+t6_LSTM or GRU _AS,Table 6,LSTM or GRU decoder / AS,5,5,match
+t6_Transformer _GIC,Table 6,Transformer decoder / GIC,46,46,match
+t6_Transformer _MIC,Table 6,Transformer decoder / MIC,13,13,match
+t6_Transformer _RS,Table 6,Transformer decoder / RS,15,15,match
+t6_Transformer _UW,Table 6,Transformer decoder / UW,8,8,match
+t6_Transformer _Media,Table 6,Transformer decoder / Media,6,6,match
+t6_Transformer _CHIC,Table 6,Transformer decoder / CHIC,4,4,match
+t6_Transformer _IEC,Table 6,Transformer decoder / IEC,4,4,match
+t6_Transformer _AS,Table 6,Transformer decoder / AS,2,2,match
+t6_Pretrained l_GIC,Table 6,Pretrained language model or LLM decoder / GIC,9,9,match
+t6_Pretrained l_MIC,Table 6,Pretrained language model or LLM decoder / MIC,3,3,match
+t6_Pretrained l_RS,Table 6,Pretrained language model or LLM decoder / RS,1,1,match
+t6_Pretrained l_UW,Table 6,Pretrained language model or LLM decoder / UW,0,0,match
+t6_Pretrained l_Media,Table 6,Pretrained language model or LLM decoder / Media,1,1,match
+t6_Pretrained l_CHIC,Table 6,Pretrained language model or LLM decoder / CHIC,2,2,match
+t6_Pretrained l_IEC,Table 6,Pretrained language model or LLM decoder / IEC,2,2,match
+t6_Pretrained l_AS,Table 6,Pretrained language model or LLM decoder / AS,1,1,match
+t6_MLLM or LLM-_GIC,Table 6,MLLM or LLM-based captioning / GIC,3,3,match
+t6_MLLM or LLM-_MIC,Table 6,MLLM or LLM-based captioning / MIC,4,4,match
+t6_MLLM or LLM-_RS,Table 6,MLLM or LLM-based captioning / RS,1,1,match
+t6_MLLM or LLM-_UW,Table 6,MLLM or LLM-based captioning / UW,0,0,match
+t6_MLLM or LLM-_Media,Table 6,MLLM or LLM-based captioning / Media,0,0,match
+t6_MLLM or LLM-_CHIC,Table 6,MLLM or LLM-based captioning / CHIC,2,2,match
+t6_MLLM or LLM-_IEC,Table 6,MLLM or LLM-based captioning / IEC,1,1,match
+t6_MLLM or LLM-_AS,Table 6,MLLM or LLM-based captioning / AS,1,1,match
+t6_total_GIC,Table 6,frameworks / GIC,87,87,match
+t6_total_MIC,Table 6,frameworks / MIC,19,19,match
+t6_total_RS,Table 6,frameworks / RS,30,30,match
+t6_total_UW,Table 6,frameworks / UW,10,10,match
+t6_total_Media,Table 6,frameworks / Media,10,10,match
+t6_total_CHIC,Table 6,frameworks / CHIC,10,10,match
+t6_total_IEC,Table 6,frameworks / IEC,14,14,match
+t6_total_AS,Table 6,frameworks / AS,9,9,match
+t6text,Sec. V-D,"DAIC: LSTM/GRU, transformer, CLIP, PLM, MLLM; GIC CLIP",39/52/11/10/9/10,39/52/11/10/9/10,match
+ds,Sec. VI; Table S18,datasets,61,61,match
+dsSplit,Sec. VI-C,GIC / DAIC datasets,22/39,22/39,match
+dsNonEnGIC,"Sec. VI-A, VI-C",non-English GIC datasets,9,9,match
+dsNonEnDAIC,Sec. VI-C; Sec. X,English-only / non-English DAIC datasets,33/6,33/6,match
+dsOneRef,Sec. VI-C,"single caption per image, DAIC / GIC",23/5,23/5,match
+dsNotPublic,Sec. VI-C,not public / of which DAIC,9/7,9/7,match
+dsCred,Sec. VI-C,credentialed-access dataset,MIMIC-CXR,MIMIC-CXR,match
+rocov2,Sec. VI-B,ROCOv2 images,"79,789","79,789",match
+nwpu,Sec. IX,NWPU-Captions images,"31,500","31,500",match
+uiec,Sec. IX,UIEC images,"4,000","4,000",match
+cidOpt,Sec. V-A,"highest CIDEr, CIDEr-optimised",155.1 (mPLUG),155.1 (mPLUG),match
+cidXE,Sec. V-A,"highest CIDEr, cross-entropy only",149.1 (PaLI-17B),149.1 (PaLI-17B),match
+m2,Sec. V-A,M2 Transformer CIDEr,131.2,131.2,match
+clipRange,Sec. V-A,CIDEr of lightweight CLIP-based designs,113-120,113-120,match
+s4rows,Table S4,rows,23,23,match
+s7rows,Table S7,methods,14,14,match
+s10rows,Table S10,rows / frameworks,8/4,8/4,match
+s15rows,Table S15,rows,4,4,match
+t1,Table 1,prior surveys compared,12,12,match
+t1alb,Table 1,Albadarneh et al.: stylistic adaptation,no,partial,MISMATCH

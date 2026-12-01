@@ -1,0 +1,106 @@
+# Tier-1 coding rules (protocol section 6; deviation D3). Applied by tools/code_tier1.py to the title, abstract and
+# keywords of every record whose final title/abstract decision is Include or Uncertain.
+# All patterns are case-insensitive regular expressions matched on word boundaries: a term only matches when it is
+# not part of a longer word or hyphenated compound (so "art" never matches "state-of-the-art").
+# Sub-domains are listed in the order used for ties that the R4 rule cannot break (see code_tier1.py).
+version: 3
+# Abstract-only assignment (no sub-domain term in the title) needs at least this many term occurrences in the
+# abstract and keywords, or one occurrence of a benchmark dataset of the sub-domain (anchors). Many generic captioning
+# abstracts name an application only as motivation ("could help visually impaired people").
+abstract_min_hits: 3
+anchors:
+  MIC: ["MIMIC-CXR", "IU X-?Ray", "CheXpert", "ROCO", "PadChest", "CX-CHR", "PEIR"]
+  RS: ["RSICD", "UCM-Captions", "Sydney-Captions", "NWPU-Captions", "RSITMD", "LEVIR-CC", "Dubai-CC", "SECOND-CC"]
+  UW: ["UICD", "PESMiniU", "PESEmphasis5k", "UIEC"]
+  MediaNews: ["GoodNews", "NYTimes800k", "Visual ?News", "BreakingNews"]
+  CHIC: ["ArtEmis", "ArtCap", "SemArt", "Iconclass"]
+  ECom: ["FACAD\\w*", "Fashion-?Gen", "DeepFashion"]
+  Assistive: ["VizWiz\\w*"]
+  Safety: ["DRAMA", "BDD-X"]
+subdomains:
+  MIC:            # Healthcare & Medical IC
+    - medical
+    - clinical
+    - radiolog\w*
+    - radiograph\w*
+    - chest x-?rays?
+    - x-?ray
+    - CXR
+    - MIMIC(-CXR)?
+    - IU X-?Ray
+    - pathology|histopatholog\w*
+    - computed tomography|\bCT\b|MRI|ultrasound|mammogra\w*
+    - endoscop\w*|colonoscop\w*|dermatolog\w*|ophthalm\w*|fundus|retina\w*|dental|surgical
+    - biomedical|diagnos\w+ caption\w*|patients?
+  RS:             # Remote Sensing IC (incl. change captioning of bitemporal images)
+    - remote sensing|remote-sensing|remotely sensed
+    - satellite\w*
+    - aerial
+    - UAVs?|drones?
+    - hyperspectral|SAR|earth observation|geospatial
+    - RSICD|UCM-Captions|Sydney-Captions|NWPU-Captions|RSITMD|LEVIR-CC|Dubai-CC
+    - bi-?temporal|multi-?temporal
+  UW:             # Underwater IC
+    - underwater
+    - under-water
+    - sea ?floor|seabed|coral\w*|aquatic|marine (?:life|organisms?|species|biology|images?)
+  MediaNews:      # Media & Content Creation IC: news
+    - news
+    - journalis\w*
+    - GoodNews|NYTimes800k|Visual ?News
+    - entity-aware caption\w*
+  MediaSocial:    # Media & Content Creation IC: social media and content
+    - social media|social network\w*
+    - twitter|tweets?|instagram|weibo|reddit|memes?|hashtags?
+    - personali[sz]ed caption\w*|user-generated
+  CHIC:           # Cultural Heritage IC
+    - arts?
+    - artworks?|paintings?|artistic|fine art
+    - cultural heritage|heritage|museums?|archaeolog\w*|iconograph\w*|historical (?:photo\w*|images?|documents?)
+    - ArtEmis|ArtCap|SemArt
+  ECom:           # Industrial & E-Commerce IC: e-commerce and fashion
+    - e-?commerce|online shopping|retail\w*
+    - product (?:descriptions?|images?|titles?|captions?)
+    - fashion|garments?|clothing|clothes|apparel
+    - advertis\w*|FACAD\w*
+  Inspection:     # Industrial & E-Commerce IC: inspection (task node)
+    - inspection
+    - construction (?:sites?|photo\w*|images?)
+    - bridge (?:inspection|damage|defects?)|defects?|cracks?|power lines?|photologs?
+    - industrial|manufacturing
+  Assistive:      # Assistive & Safety IC: visual assistance
+    - blind (?:people|persons?|users?|individuals?)|the blind|blindness
+    - visually impaired|visual impairments?|low vision|people with vision loss
+    - VizWiz\w*
+    - accessibility|alt[- ]text|screen readers?|assistive
+  Safety:         # Assistive & Safety IC: traffic, driving risk, surveillance
+    - driving|autonomous vehicles?|self-driving|dash ?cams?
+    - traffic|road scenes?|pedestrians?|accidents?|hazard\w*|risk locali[sz]ation
+    - surveillance|CCTV|waterways?|maritime|ships?|ship navigation
+# A record that matches no sub-domain is GIC if it shows a captioning cue, and Unclear otherwise.
+caption_cue:
+  - captions?|captioning|captioner\w*
+  - image descriptions?|describ\w+ (?:images?|photos?|pictures?|scenes?)
+  - image-to-text|image to text|report generation
+tasks:              # first match wins; default IC
+  RSICC:      ["change captioning", "change caption\\w*", "caption\\w* (?:the )?changes"]
+  ReportGen:  ["report generation", "generat\\w+ (?:radiology |medical |diagnostic )?reports?", "radiology reports?", "medical reports?"]
+  Dense:      ["dense caption\\w*", "region caption\\w*"]
+  Paragraph:  ["paragraph", "detailed caption\\w*", "long captions?"]
+  Retrieval:  ["image-text retrieval", "cross-modal retrieval", "text-image retrieval"]
+  VQA:        ["visual question answering", "VQA"]
+languages:
+  multilingual: ["multilingual", "multi-lingual", "cross-lingual", "crosslingual", "low-resource languages?", "non-English"]
+  named: [Hindi, Bengali, Bangla, Urdu, Arabic, Chinese, Mandarin, Japanese, Korean, Vietnamese, Persian, Farsi, Turkish,
+          Indonesian, Thai, German, French, Spanish, Portuguese, Russian, Tamil, Telugu, Marathi, Assamese, Nepali,
+          Swahili, Amharic, Hausa, Yoruba, Italian, Dutch, Greek, Hebrew, Malay, Punjabi, Gujarati, Kannada, Malayalam,
+          Odia, Sinhala, Kazakh, Uzbek, Mongolian, Tibetan, Uyghur, Filipino, Polish, Czech, Ukrainian, Romanian,
+          Hungarian, Swedish, Lao, Khmer, Burmese, Kurdish, Pashto, Sanskrit]
+  # a language name counts only when a language cue occurs within this many characters of it
+  window: 60
+  cue: "captions?|captioning|descriptions?|sentences?|language|text|reports?|dataset|corpus"
+style:
+  affective: ["sentiment\\w*", "emotion\\w*", "affective", "feelings?", "positive and negative"]
+  stylised:  ["styli[sz]ed", "styles?", "humou?r\\w*", "romantic", "personality", "poetic", "poetry", "engaging", "attractive captions?"]
+mllm: ["large language models?", "LLMs?", "MLLMs?", "LVLMs?", "multimodal large", "large vision-language models?", "vision-language models?",
+       "GPT-?\\w*", "LLaVA\\w*", "BLIP-2", "InstructBLIP", "Qwen\\w*", "MiniGPT\\w*", "Gemini", "foundation models?"]

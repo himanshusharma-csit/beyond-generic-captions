@@ -1,0 +1,37 @@
+% Column proportions of \TW sum to 1.00 (0.07/0.17/0.16/0.15/0.21/0.24)
+
+% \TW is the usable width after subtracting vertical rule overhead
+\newlength{\TW}
+\setlength{\TW}{\dimexpr\textwidth - 30pt\relax}% 12 x 2.5pt column padding
+
+{\footnotesize\setlength{\tabcolsep}{2.5pt}\renewcommand{\arraystretch}{1.1}
+\begin{longtable}{p{0.07\TW}>{\raggedright\arraybackslash}p{0.17\TW}>{\raggedright\arraybackslash}p{0.16\TW}>{\raggedright\arraybackslash}p{0.15\TW}>{\raggedright\arraybackslash}p{0.21\TW}>{\raggedright\arraybackslash}p{0.24\TW}}
+
+\caption{Comparison of the \NumGICTable{} generic image captioning (GIC) frameworks that meet the inclusion rule of Section~\ref{sec:method-eligibility} (Section~\ref{GIC-Literature}) (landmark vision-language captioners are named in parentheses) in terms of visual encoder, language decoder, datasets, and evaluation metrics}
+\label{GIC-Table} \\
+
+% ---- First-page header ----
+\hline
+\textbf{Year} & \textbf{Author(s)} & \textbf{Visual Encoder} & \textbf{Language Decoder} & \textbf{Datasets} & \textbf{Evaluation Metrics} \\
+\hline
+\endfirsthead
+
+% ---- Continuation header (repeated on every subsequent page) ----
+\multicolumn{6}{c}{\tablename~\thetable{} \textit{-- continued from previous page}} \\[2pt]
+\hline
+\textbf{Year} & \textbf{Author(s)} & \textbf{Visual Encoder} & \textbf{Language Decoder} & \textbf{Datasets} & \textbf{Evaluation Metrics} \\
+\hline
+\endhead
+
+% ---- Footer on all pages except last ----
+\hline
+\multicolumn{6}{r}{\textit{Continued on next page}} \\
+\endfoot
+
+% ---- Footer on last page ----
+\hline
+\endlastfoot
+
+% ================================================================
+% DATA ROWS
+% ================================================================

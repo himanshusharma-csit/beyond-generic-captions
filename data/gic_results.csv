@@ -1,0 +1,24 @@
+key,model,year,regime,B4,M,C,S,pretrain_data,params,source,notes
+2020_Cornia_M2,M$^2$ Transformer,2020,CIDEr-opt.,39.1,29.2,131.2,22.6,none,,"Table 2, PDF p.6 (printed p.10580)",no external pretraining
+2020_Li_Oscar,Oscar (large),2020,XE,37.4,30.7,127.8,23.5,6.5M pairs,,"Table 2(e), PDF p.10; pretraining size p.9",arXiv v5
+2020_Li_Oscar,Oscar (large),2020,CIDEr-opt.,41.7,30.6,140.0,24.5,6.5M pairs,,"Table 2(e), PDF p.10",
+2021_Zhang_VinVL,VinVL (OSCAR+ large),2021,XE,38.5,30.4,130.8,23.4,5.65M,,"Table 7, PDF p.6 (printed p.5580); data size from LEMON Table 4",
+2021_Zhang_VinVL,VinVL (OSCAR+ large),2021,CIDEr-opt.,41.0,31.1,140.9,25.2,5.65M,,"Table 7, PDF p.6 (printed p.5580)",
+2021_Mokady_ClipCap,ClipCap (Transformer),2021,XE,33.5,27.5,113.1,21.1,frozen CLIP,43M trainable,"Table 1(C), PDF p.5",values rounded from 33.53/27.45/113.08/21.05
+2022_Hu_LEMON,LEMON (huge),2022,XE,41.5,30.8,139.1,24.1,200M (ALT200M),674M,"Table 4, PDF p.6 (printed p.17964); params Sect. 3, PDF p.4",
+2022_Hu_LEMON,LEMON (huge),2022,CIDEr-opt.,42.6,31.4,145.5,25.5,200M (ALT200M),674M,"Table 4, PDF p.6 (printed p.17964)",
+2022_Wang_SimVLM,SimVLM (huge),2022,XE,40.6,33.7,143.3,25.4,1.8B pairs,,"Tables 1-2, PDF pp.5-6; data size per LEMON Table 4",
+2022_Yu_CoCa,CoCa,2022,XE,40.9,33.9,143.6,24.7,JFT-3B + ALIGN,2.1B,"Table 6, PDF p.11; params per GIT Sect. 4.2 p.6; pretraining data Sect. 4.1 (Training Setup), PDF p.6",no CIDEr-specific optimization (p.11)
+2022_Li_BLIP,BLIP (ViT-L),2022,XE,40.4,,136.7,,129M images,,"Table 7, PDF p.7",
+2022_Wang_OFA,OFA (huge),2022,XE,43.9,31.8,145.3,24.8,\textasciitilde{}20M public pairs,940M,"Table 2, PDF p.5; size range 33M-940M Sect. 3.5 p.5; pretraining data Sect. 1 (contributions), PDF p.2",
+2022_Wang_OFA,OFA (huge),2022,CIDEr-opt.,44.9,32.5,154.9,26.6,\textasciitilde{}20M public pairs,940M,"Table 2, PDF p.5; pretraining data Sect. 1 (contributions), PDF p.2",
+2022_Li_mPLUG,mPLUG (ViT-L/14),2022,XE,43.1,31.4,141.0,24.2,14M images,,"Table 1, PDF p.5 (printed p.7245)",
+2022_Li_mPLUG,mPLUG (ViT-L/14),2022,CIDEr-opt.,46.5,32.0,155.1,26.0,14M images,,"Table 1, PDF p.5 (printed p.7245)",highest CIDEr-opt. value in this table
+2022_Wang_GIT,GIT,2022,XE,44.1,31.5,144.8,24.7,0.8B pairs,0.7B,arXiv:2205.14100 App. B Table 12; CIDEr also TMLR Table 2(a) p.7; size Sect. 4.1 p.6,
+2022_Wang_GIT,GIT,2022,CIDEr-opt.,44.1,32.2,151.1,26.3,0.8B pairs,0.7B,arXiv:2205.14100 App. B Table 12 (SCST),
+2023_Chen_PaLI,PaLI-17B,2023,XE,,,149.1,,~1B WebLI pairs,17B,"Table 1, PDF p.6; XE fine-tuning Sect. 4 p.6; data Sect. 3 p.4",only CIDEr reported
+2023_Li_BLIP2,BLIP-2 (ViT-g OPT-2.7B),2023,XE,43.7,,145.8,,,1.1B trainable,"Table 3, PDF p.7",
+2023_Ramos_SmallCap,SmallCap,2023,XE,37.0,27.9,119.7,21.3,frozen CLIP,7M trainable (218M total),"Table 1, PDF p.4 (printed p.2843)",
+2023_Li_DeCap,DeCap (COCO text only),2023,Zero-shot,24.7,25.0,91.2,18.7,frozen CLIP,,"Table 2, PDF p.7",unpaired in-domain setting
+2024_Xiao_Florence2,Florence-2-L (generalist),2024,XE,,,143.3,,126M images / 5B annotations (FLD-5B),0.77B,"Table 4, PDF p.8; params Sect. 6 p.6",only CIDEr reported
+2022_Alayrac_Flamingo,Flamingo-80B (fine-tuned),2022,XE,,,138.1,,1.8B + 312M pairs; 43M web pages,80B,"Table 2, PDF p.8; data and size Sect. 2.4 and 3, PDF p.6","split labelled ""COCO test"" in Table 2; Karpathy test per GIT Table 2(a) p.7; fine-tuned without CIDEr optimisation (Table 2 caption)"

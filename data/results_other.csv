@@ -1,0 +1,13 @@
+key,table,dataset,variant,regime,split,scale,B4,M,R,C,S,source,note
+2022_Dognin,VizWiz,VizWiz-Captions,Ensemble of 90 models (copy + non-copy),XE,test-challenge,100,27.44,22.25,50.20,81.04,17.00,Table 3 (journal p.450),winning entry of the VizWiz 2020 captioning challenge; ensemble
+2023_Yu,VizWiz,VizWiz-Captions,DualNet+cons (label-consistency loss),XE,test (EvalAI server; test-dev/test-std not named),100,23.75,20.34,47.32,62.62,15.91,Table 2 (proceedings p.6285),synthetic corruption used only in training; inference on the original images
+2022_Wang_GIT,VizWiz,VizWiz-Captions,GIT (0.7B),XE,test-std,100,,,,114.4,,Table 2(c) p.7,CIDEr only; public evaluation server
+2023_Chen_PaLI,VizWiz,VizWiz-Captions,PaLI-17B,XE,test-std,100,,,,124.7,,Table 1 p.6,CIDEr only; OCR strings from an automatic service given as extra input (p.6); test-dev 123.0
+2025_Li_AquaSketch,UW,PESMiniU,AquaSketch + top-down dual-branch pyramid,CIDEr-opt,80/10/10,1,0.3452,0.2757,0.5713,1.0333,0.2128,Table II p.11,CE then RL fine-tuning with CIDEr reward (p.9); split p.9
+2025_Li_AquaSketch,UW,PESEmphasis5k,AquaSketch + top-down dual-branch pyramid,CIDEr-opt,80/10/10,1,0.2669,0.2329,0.5118,0.7533,0.1680,Table III p.11,PESEmphasis5k contains natural and underwater images (p.9)
+2025_Li,UW,UICD,UICM-SOFF (ResNeXt; meta-weight initialisation),CIDEr-opt,70/15/15,1,0.3953,0.2988,0.5888,1.2831,0.2368,Table 4 p.10 (journal p.449),SCST with CIDEr reward (p.6); split p.9; the same values are quoted in the IJCV paper of Li et al. (Table 5)
+2025_Li_AquaSketch,UW,UICD,AquaSketch + top-down dual-branch pyramid,CIDEr-opt,70/15/15,1,0.4281,0.3205,0.6287,1.3843,0.2555,Table IV p.12,
+2026_Li,UW,PESMiniU,Region-aware framework (RAMP; RL),CIDEr-opt,80/10/10 (random),1,0.3121,0.2690,0.5613,0.9732,0.1970,Table 3 p.11,CE-only B-4 0.2571 / C 0.8774 (Table 11 p.16)
+2026_Li,UW,PESEmphasis5k,Region-aware framework (RAMP; RL),CIDEr-opt,80/10/10 (random),1,0.2605,0.2289,0.5103,0.7764,0.1704,Table 4 p.12,called Emphasis5k in the paper
+2026_Li,UW,UICD,Region-aware framework (RAMP; RL),CIDEr-opt,70/15/15,1,0.4281,0.3216,0.6296,1.4719,0.2581,Table 5 p.12,CE-only B-4 0.4100 / C 1.3147 (Table 11 p.16)
+2026_Li_JointUIEC,UW,UIEC,Joint enhancement + captioning (SCST),CIDEr-opt,70/15/15 (random),1,0.3962,0.3066,0.5978,1.2831,0.2354,Table IV p.14,cross-entropy only: B-4 0.3844 / C 1.1477 (Table III p.13); UIEC is the paper's own dataset

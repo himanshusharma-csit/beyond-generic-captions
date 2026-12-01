@@ -1,0 +1,29 @@
+\begin{table*}[!t]
+\centering
+\scriptsize
+\caption{MLLM- and LLM-based captioning frameworks discussed in this survey (RSGPT, SkyEyeGPT, GeoChat, and MEKA are discussed but are not among the counted frameworks of the framework tables): base model, adaptation type, evaluation benchmark, and whether the paper compares the model with dedicated (non-MLLM) captioning architectures. Adaptation: Prompt = no parameter update; Adapter/Prompt learning = LLM frozen, small modules trained; LoRA = low-rank updates of the LLM; Partial/Full fine-tune = some/all LLM parameters trained. Own = benchmark introduced by the paper.}
+\label{tab:MLLMAdaptation}
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{2.6cm}>{\raggedright\arraybackslash}p{2.1cm}>{\raggedright\arraybackslash}p{3.3cm}>{\raggedright\arraybackslash}p{2.6cm}>{\raggedright\arraybackslash}p{3.3cm}>{\raggedright\arraybackslash}p{1.2cm}@{}}
+\toprule
+Model & Domain & Base model & Adaptation & Benchmark & vs.\ dedicated \\
+\midrule
+EVCap~\cite{2024_Li_EVCap} & GIC & EVA-CLIP + Q-Former, Vicuna-13B & Adapter (frozen LLM) & MS COCO, NoCaps, Flickr30K & Yes \\
+mBLIP~\cite{2024_Geigle_mBLIP} & Linguistic & BLIP-2 Q-Former, mT0-XL or BLOOMZ-7B & LoRA & XM3600, xFlickrCO & Yes \\
+CDZL~\cite{2025_Zhao} & Stylistic & ChatGPT-3.5 + RoBERTa sampler & Prompt (training-free) & SentiCap & Yes \\
+GeoChat~\cite{2024_Kuckreja_GeoChat} & Remote sensing & LLaVA-v1.5 (frozen CLIP encoder) & LoRA & Own region-captioning set & No \\
+RSGPT~\cite{2025_RSGPT} & Remote sensing & InstructBLIP (frozen encoder and LLM) & Partial fine-tune & UCM-Captions, Sydney-Captions, RSICD & Yes \\
+SkyEyeGPT~\cite{2025_SkyEyeGPT} & Remote sensing & EVA visual encoder, LLaMA2-chat & LoRA & UCM-Captions, Sydney-Captions, RSICD, CapERA & Yes \\
+Prompt-CC~\cite{2023_Liu} & Remote sensing (change) & GPT-2 (frozen) & Prompt learning (frozen LLM) & LEVIR-CC & Yes \\
+MAIRA-1~\cite{2023_Hyland_MAIRA1} & Medical & RAD-DINO (frozen), Vicuna-7B & Full LLM fine-tune & MIMIC-CXR (Findings) & Yes \\
+MAIRA-2~\cite{2024_Bannur_MAIRA2} & Medical & Rad-DINO-MAIRA-2 (frozen), Vicuna-7B v1.5 & Full LLM fine-tune & MIMIC-CXR, IU X-Ray (Findings) & No \\
+MGKF~\cite{2024_Chen2} & Medical & LLaVA-v1.5-7B & Full fine-tune & IU X-Ray, MIMIC-CXR, ROCOv2, PathCap & Yes \\
+IQAGPT~\cite{2024_Chen1} & Medical (CT quality) & medical VLM captioner + ChatGPT & Fine-tune VLM, prompt LLM & Own CT-IQA & No \\
+LLaVA heritage captioner~\cite{2025_Reshetnikov} & Cultural heritage & LLaVA-v1.5-7B (CLIP ViT, Vicuna-7B) & LoRA & Own crowdsourced heritage set, SemArt & No \\
+Relic captioning pipeline~\cite{2026_ChineseRelicsLLM} & Cultural heritage & ViT-GPT2 VLM + GPT2-Chinese LLM & Full fine-tune & Own relic set, British Museum test set & Yes \\
+Fashion RAG captioner~\cite{2025_Gondal} & E-commerce & YOLO + CLIP-FAISS retrieval, Llama 3 & Prompt (retrieval-augmented) & Own South Asian apparel set & Yes \\
+MEKA~\cite{2025_MEKA} & Media & GPT-4o, LLaVA-1.6 & Prompt (retrieval-augmented) & Own X (Twitter) posts & No \\
+Da Yu~\cite{2026_Guan_DaYu} & Assistive \& safety & MobileCLIP + Qwen2.5 (small variants) & Full fine-tune (two-stage) & Own WaterCaption & Yes \\
+\bottomrule
+\end{tabular}
+\end{table*}
